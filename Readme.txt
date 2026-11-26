@@ -9,7 +9,7 @@ Este repositório reúne os códigos em Python, bases consolidadas e visualizaç
 3. Pareamento por Nível Socioeconômico e Porte (`03_pareamento_inse_porte.py`): seleção das escolas pares na RMBH com perfil socioeconômico equivalente (ΔINSE<0,05 em 2019) e porte escolar dentro da faixa de ±50% das matrículas de Ensino Médio da respectiva unidade SOMAR.S
 4. Análise Exploratória de Porte e INSE (`04_graficos_nuvem_inse.py`): gráficos de dispersão detalhando o comportamento das matrículas e do INSE após a definição dos pares.
 5. Decomposição do IDEB (`05_ideb_decomposicao.py`): cruzamento com os resultados do IDEB e decomposição entre variação de desempenho (SAEB) e indicador de rendimento (aprovação).
-6. Trade-offs de Matrículas e Seleção (`06_tradeoffs_matriculas.py`): avaliação da retração de matrículas (Ensino Médio regular, EJA e Educação Profissional) e teste de correlação com o perfil socioeconômico do alunado.
+6. Trade-offs de Matrículas e Seleção (`06_matriculas.py`): avaliação da retração de matrículas (Ensino Médio regular, EJA e Educação Profissional) e teste de correlação com o perfil socioeconômico do alunado.
 7. Complexidade de Gestão × IDEB (`07_icg_quadrantes.py`): cruzamento com o Índice de Complexidade de Gestão (ICG/INEP) e análise de quadrantes (ΔICG x ΔIDEB).
 
 ## Bases de Dados Utilizadas
